@@ -16,7 +16,7 @@ Going forward, only the English version of `messages.json` will include the `des
 
 You may be asked to provide additional translations, especially in this early phase as development is ongoing and minor feature changes may occur.
 
-In such cases, the request will be only for new messages, referenced by `message key`, which need translation. In the `message.json` files, the message keys are the values that precede the object with a property named `message`.
+In such cases, the request will be only for new messages, referenced by `message key`, which need translation. In the `messages.json` files, the message keys are the values that precede the object with a property named `message`.
 
 For example, in the following excerpt, the `landmarksLabel` message key refers to the `message` with the value of `Landmarks`.
 ```
