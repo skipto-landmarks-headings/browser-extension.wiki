@@ -47,7 +47,10 @@ A message value that needs to be translated may include \'placeholders\', which 
 ```
 In this example, the `headingLevel` message value includes the placeholders `$TEXT$` and `$LEVEL$`.
 
-In a case such as this one, it is important to understand the purpose of the message, as described in the `description` field. This message is used as the value of the `aria-label` attribute, which is placed on a heading menu item. Following the heading text content ($TEXT$ placeholder), it includes the added information, beginning with a `comma` punctuation character, which is necessary for the screen reader voice to pause briefly after the text content, and then the phrase `heading level`, followed by a numeric value representing the level.
+When placeholders are present, it is important to understand the purpose of the message, as described in the `description` field, and what a fully rendered message will look like.
 
-The `example` fields can be used to construct an aria-label value in its entirety:
-    "Top headlines, heading level 2".
+This message is used as the value of the `aria-label` attribute, which is placed on a heading menu item. Following the heading text content ($TEXT$), it includes the added information, beginning with a `comma` punctuation character, which is necessary for the screen reader voice to pause briefly after the text content, and then the phrase `heading level`, followed by a numeric value representing the level ($LEVEL$).
+
+Using the `example` fields above, the aria-label value would be rendered as: "Top headlines, heading level 2".
+
+Of course, this is just an example. The aria-label for each heading menu item will be rendered dynamically, depending on the heading text and its level.
