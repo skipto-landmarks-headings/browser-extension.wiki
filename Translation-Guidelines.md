@@ -47,7 +47,7 @@ A message value that needs to be translated may include \'placeholders\', which 
 ```
 In this example, the `headingLevel` message value includes the placeholders `$TEXT$` and `$LEVEL$`.
 
-When placeholders are present, it is important to understand the purpose of the message, as described in the `description` field, and what a fully rendered message will look like.
+When placeholders are present, it is important to understand the purpose of the message, as indicated by the `description` field, as well as what a fully rendered message will look like.
 
 This message is used as the value of the `aria-label` attribute, which is placed on each heading menu item. Its construction begins with the heading `$TEXT$` content, followed by added information, which begins with a `comma` character (necessary for the screen reader voice to pause briefly after the text content), then the phrase `heading level`, and finally a numeric value representing the heading `$LEVEL$`.
 
