@@ -55,4 +55,4 @@ Its construction begins with the heading `$TEXT$` content, followed by a `comma`
 
 Using the `example` fields above, the aria-label value would be rendered as: `"Top headlines, heading level 2"`.
 
-Extrapolating from this example, one can see that the aria-label for each heading menu item will be rendered dynamically, based on its text content, the translation you provide for ',heading level ' (note punctuation), and its numeric heading level value.
+Extrapolating from this example, one can see that the aria-label for each heading menu item will be rendered dynamically, based on its text content, the translation you provide for ', heading level' (note punctuation and any necessary space characters before or after), and its numeric heading level value.
