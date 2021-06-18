@@ -4,11 +4,13 @@ The translations that you provide will be stored in a JSON file named `messages.
 
 Within the `_locales` folder are sub-folders with names corresponding to [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). Each `messages.json` file resides in its corresponding folder.
 
-### List of message.json files
+### List of messages.json files
 
 * [`en` - English](https://github.com/skipto/extension/blob/master/_locales/en/messages.json)
 * [`es` - Spanish](https://github.com/skipto/extension/blob/master/_locales/es/messages.json)
 * [`ko` - Korean](https://github.com/skipto/extension/blob/master/_locales/ko/messages.json)
+
+Going forward, only the English version of `messages.json` will include the `description` fields for messages. To review your translations, you may need to refer to the English version to obtain this additional information.
 
 ## Translation updates
 
