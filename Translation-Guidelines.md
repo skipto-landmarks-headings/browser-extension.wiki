@@ -34,11 +34,11 @@ A message value that needs to be translated may include \'placeholders\', which 
     "message": "$TEXT$, heading level $LEVEL$",
     "description": "aria-label attribute value for heading menu item with added heading level info",
     "placeholders": {
-      "text": {
+      "TEXT": {
         "content": "$1",
         "example": "Top headlines"
       },
-      "level": {
+      "LEVEL": {
         "content": "$2",
         "example": "2"
       }
