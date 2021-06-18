@@ -49,8 +49,8 @@ In this example, the `headingLevel` message value includes the placeholders `$TE
 
 When placeholders are present, it is important to understand the purpose of the message, as described in the `description` field, and what a fully rendered message will look like.
 
-This message is used as the value of the `aria-label` attribute, which is placed on a heading menu item. Following the heading text content ($TEXT$), it includes the added information, beginning with a `comma` punctuation character, which is necessary for the screen reader voice to pause briefly after the text content, and then the phrase `heading level`, followed by a numeric value representing the level ($LEVEL$).
+This message is used as the value of the `aria-label` attribute, which is placed on each heading menu item. Following the heading `$TEXT$` content, it includes the added information, beginning with a `comma` character, which is necessary for the screen reader voice to pause briefly after the text content, the phrase `heading level`, and a numeric value representing the heading `$LEVEL$`.
 
 Using the `example` fields above, the aria-label value would be rendered as: "Top headlines, heading level 2".
 
-Of course, this is just an example. The aria-label for each heading menu item will be rendered dynamically, depending on the heading text and its level.
+Extrapolating from this example, one can see that the aria-label for each heading menu item will be rendered dynamically, depending on its heading text and level.
