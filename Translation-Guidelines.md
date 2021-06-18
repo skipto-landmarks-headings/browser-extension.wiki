@@ -16,7 +16,7 @@ Going forward, only the English version of `messages.json` will include the `des
 
 You may be asked to provide additional translations, especially in this early phase as development is ongoing and minor feature changes may occur.
 
-In such cases, the request will be for only the new messages, referenced by `Message Key`, which need translation. In the `message.json` files, the message keys are the values that precede the object with a property named `message`.
+In such cases, the request will be only for new messages, referenced by `message key`, which need translation. In the `message.json` files, the message keys are the values that precede the object with a property named `message`.
 
 For example, in the following excerpt, the `landmarksLabel` message key refers to the `message` with the value of `Landmarks`.
 ```
@@ -24,3 +24,25 @@ For example, in the following excerpt, the `landmarksLabel` message key refers t
   "message": "Landmarks"
 }
 ```
+## Messages with Placeholders
+
+A message value that needs to be translated may include \'placeholders\', which are strings enclosed within dollar sign symbols ('$'). Please translate all of the text in the phrase, including punctuation, but without modifying the placeholders, as they will be replaced with content from the web page.
+
+### Example: `headingLevel`
+```
+  "headingLevel": {
+    "message": "$TEXT$, heading level $LEVEL$",
+    "description": "aria-label attribute value for heading menu item with added heading level info",
+    "placeholders": {
+      "text": {
+        "content": "$1",
+        "example": "Top headlines"
+      },
+      "level": {
+        "content": "$2",
+        "example": "2"
+      }
+    }
+  }
+```
+In this example, the `headingLevel` message value includes the placeholders `$TEXT$` and `$LEVEL$`.
