@@ -24,9 +24,9 @@ For example, in the following excerpt, the `landmarksLabel` message key refers t
   "message": "Landmarks"
 }
 ```
-## Messages with Placeholders
+## Messages with placeholders
 
-A message value that needs to be translated may include \'placeholders\', which are strings enclosed within dollar sign symbols ('$'). Please translate all of the text in the phrase, including punctuation, but without modifying the placeholders, as they will be replaced with content from the web page.
+A message value that needs to be translated may include 'placeholders', which are strings enclosed within dollar sign symbols ('$'). Please translate all of the text in the phrase, including punctuation, but without modifying the placeholders, as they will be replaced with content from the web page.
 
 ### Example: `headingLevel`
 ```
