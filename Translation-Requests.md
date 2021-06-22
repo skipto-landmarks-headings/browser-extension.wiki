@@ -13,4 +13,5 @@
 
 ## Wanted
 
-* `fr` - French
+* `fr` - French: Emily
+* `zh` - Chinese: Anna
