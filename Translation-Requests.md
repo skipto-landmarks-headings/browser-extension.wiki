@@ -7,11 +7,11 @@
 
 * `de` - German: Hadi Rangin
 * `fa` - Farsi: Hadi Rangin
-* `hi` - Hindi: Kumar
 * `it` - Italian: Joanmarie Diggs
-* `ja` - Japanese: Yoda
 
 ## Wanted
 
 * `fr` - French: Emily
+* `hi` - Hindi: Kumar
+* `ja` - Japanese: Yoda
 * `zh` - Chinese: Anna
