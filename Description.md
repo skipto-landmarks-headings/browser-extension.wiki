@@ -8,7 +8,7 @@ The "Skip To" menu includes an outline of the heading structure of a page for al
 Screen readers have built-in functions to separately view the landmark regions and headings of a page, but the "Skip To" extension also provides benefit to them. By providing a unified and filtered list of the most frequently used regions and top level headings, the screen reader user has a much shorter lists of items to read to get to the most important parts of a web page.
 
 ## Keyboard Shortcuts
-To open the "Skip To" menu using the keyboard, press <b>Alt+2</b> (or <b>Option+2</b> on the Mac).
+To open the "Skip To" menu using the keyboard, press <b>Alt+2</b> (<b>Option+2</b> on the Mac).
 
 You can move through the menu items by pressing the following keys:
 * <b>arrow down</b>, <b>arrow up</b>: step through the items one at a time
