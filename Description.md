@@ -11,13 +11,15 @@ Screen readers have built-in functions to separately view the landmark regions a
 To open the "Skip To" menu using the keyboard, press <b>Alt+2</b> (<b>Option+2</b> on the Mac).
 
 You can move through the menu items by pressing the following keys:
-* <b>arrow down</b>, <b>arrow up</b>: step through the items one at a time
-* <b>page down</b>, <b>page up</b>: move eight items forward or backward
-* <b>home</b>, <b>end</b>: move to first or last item
-* <b>m</b>: 'main' landmark
-* <b>n</b>: next 'navigation' landmark
-* <b>s</b>: next 'search' landmark
-* <b>1</b>, <b>2</b>, <b>3</b>, <b>4</b>, <b>5</b>, <b>6</b>: next heading of that level
+<ul>
+<li><b>arrow down</b>, <b>arrow up</b>: step through the items one at a time</li>
+<li><b>page down</b>, <b>page up</b>: move eight items forward or backward</li>
+<li><b>home</b>, <b>end</b>: move to first or last item</li>
+<li><b>m</b>: 'main' landmark</li>
+<li><b>n</b>: next 'navigation' landmark</li>
+<li><b>s</b>: next 'search' landmark</li>
+<li><b>1</b>, <b>2</b>, <b>3</b>, <b>4</b>, <b>5</b>, <b>6</b>: next heading of that level</li>
+</ul>
 
 ## Skip To Options
 The "Skip To" extension options allow the user to configure the number of heading levels used to create the outline. The benefit of limiting the heading levels is to make the outline shorter and easier to scan for topics of interest. There is an additional option to limit the list of headings to only headings in the main landmark region. In well structured pages, the main region contains the most important information on the page; limiting headings to the main region makes it easier to identify topics of interest by filtering out headings in other parts of the page.
