@@ -1,5 +1,5 @@
 "Skip to Landmarks and Headings" extends the [Chrome/Firefox] browser by identifying and providing navigation to the ARIA landmark regions and HTML section headings (h1-h6) of a web page.
 
-The extension provides a menu of landmark regions and an outline of the heading structure of a page. The menu can be opened using a shortcut key `ALT+2` (or `Option+2` on the Mac) and cursors keys can then be used to navigate the menu. Activating a menu item scrolls the item into view and moves keyboard focus to the corresponding section of the page.
+The extension provides a menu divided into two groups: (1) the important landmark regions and (2) an outline of the heading structure of the active tab web page. The `keyboard shortcut` for opening the menu is `ALT+2` (or `OPT+2` on the Mac). The cursors keys (`ARROW-DOWN` and `ARROW-UP`) can be used to navigate the menu. Activating a menu item scrolls the item into view and moves keyboard focus to the corresponding section of the page.
 
 "Skip to Landmarks and Headings" provides a means for people using the keyboard to efficiently navigate to specific content on the page. The outline of headings provides an easy way for people to view the topics on a web page without having to scroll through the entire page.
