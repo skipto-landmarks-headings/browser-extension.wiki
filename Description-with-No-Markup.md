@@ -19,11 +19,17 @@ To open the "Skip To" menu using the keyboard, press Alt+2 (Option+2 on the Mac)
 You can move through the menu items by pressing the following keys:
 
 arrow down, arrow up: step through the items one at a time
+
 page down, page up: move eight items forward or backward
+
 home, end: move to first or last item
+
 m: 'main' landmark
+
 n: next 'navigation' landmark
+
 s: next 'search' landmark
+
 1, 2, 3, 4, 5, 6: next heading of that level
 
 Skip To Options
