@@ -1,3 +1,6 @@
+<b>Overview</b>
+The "Skip to Landmarks and Headings" extension was developed at the University of Illinois by members of the Accessible IT Group, Disability Resources and Educational Services, College of Applied Health Sciences.
+
 <b>Keyboard Navigation and WCAG Bypass Blocks</b>
 The "Skip To" extension implements a long standing browser accessibility requirement to implement keyboard navigation to landmark regions and section headings based on the W3C WCAG Success Criteria 2.4.1 "Bypass Blocks" requirement and the W3C UAAG Requirement 9.9 "Structured Navigation". Many people with disabilities cannot use a mouse or touch pad to navigate the content of a web page and they typically rely on only using the keyboard for operating the browser. The built-in keyboard support in browsers is limited to the TAB key to navigate to links and form controls. The "Skip To" extension adds additional keyboard support to navigate the landmark and heading structure using the keyboard, a major improvement for accessing the non-interactive content of a page.
 
