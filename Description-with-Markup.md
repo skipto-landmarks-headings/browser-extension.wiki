@@ -21,9 +21,11 @@ The "Skip To" extension options allow the user to configure the number of headin
 There is an additional option to limit the list of headings to only those contained within the 'main' landmark region. In well structured pages, the 'main' region contains the most important information on the page; limiting headings to the 'main' region makes it easier to identify topics of interest by filtering out headings in other parts of the page.
 
 <b>Keyboard Navigation and WCAG Bypass Blocks</b>
-The "Skip To" extension implements a long standing browser accessibility requirement to implement keyboard navigation to landmark regions and section headings based on the W3C WCAG Success Criteria 2.4.1 "Bypass Blocks" requirement and the W3C UAAG Requirement 9.9 "Structured Navigation". Many people with disabilities cannot use a mouse or touch pad to navigate the content of a web page and they typically rely on only using the keyboard for operating the browser.
+The "Skip To" extension implements a long standing browser accessibility requirement to implement keyboard navigation to landmark regions and section headings based on the W3C WCAG Success Criteria 2.4.1 "Bypass Blocks" requirement and the W3C UAAG Requirement 9.9 "Structured Navigation".
 
-The built-in keyboard support in browsers is limited to the Tab key to navigate to links and form controls. The "Skip To" extension adds additional keyboard support to navigate the landmark and heading structure using the keyboard, a major improvement for accessing the non-interactive content of a page.
+Many people with disabilities cannot use a mouse or touchpad to navigate the content of a web page and they typically rely on only using the keyboard for operating the browser. However, the built-in keyboard support in browsers is limited to the Tab key for navigating to links and form controls.
+
+The "Skip To" extension adds additional keyboard support for navigating the landmarks and heading structure using the keyboard, a major improvement for accessing the non-interactive content of a page.
 
 <b>Heading Outline</b>
 The "Skip To" menu includes an outline of the heading structure of a page for all users to view and use for page navigation. The outline provides a convenient way for users to get an overview the content of a page without having to scroll through the entire page.
