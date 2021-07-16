@@ -1,6 +1,6 @@
 <b>Keyboard Shortcuts</b>
 
-To open the "Skip To" menu using the keyboard, press <b>alt+2</b> (or <b>option+2</b> on macOS).
+Press <b>alt+2</b> (or <b>option+2</b> on macOS) to toggle the "Skip To" menu open or closed. 
 
 You can navigate through the menu items by pressing the following keys:
 <ul>
