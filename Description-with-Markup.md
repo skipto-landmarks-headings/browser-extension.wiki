@@ -1,12 +1,12 @@
 <b>Keyboard Shortcuts</b>
 
-To open the "Skip To" menu using the keyboard, press <b>alt+2</b> (<b>option+2</b> on macOS).
+To open the "Skip To" menu using the keyboard, press <b>alt+2</b> (or <b>option+2</b> on macOS).
 
 You can move through the menu items by pressing the following keys:
 <ul>
-<li><b>arrow down</b>, <b>arrow up</b>: step through the items one at a time</li>
+<li><b>arrow down</b>, <b>arrow up</b>: move to the next or previous item</li>
 <li><b>page down</b>, <b>page up</b>: move eight items forward or backward</li>
-<li><b>home</b>, <b>end</b>: move to first or last item</li>
+<li><b>home</b>, <b>end</b>: move to the first or last item</li>
 <li><b>m</b>: 'main' landmark</li>
 <li><b>n</b>: next 'navigation' landmark</li>
 <li><b>s</b>: next 'search' landmark</li>
