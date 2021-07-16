@@ -2,7 +2,7 @@
 
 To open the "Skip To" menu using the keyboard, press <b>alt+2</b> (or <b>option+2</b> on macOS).
 
-You can move through the menu items by pressing the following keys:
+You can navigate through the menu items by pressing the following keys:
 <ul>
 <li><b>arrow down</b>, <b>arrow up</b>: move to the next or previous item</li>
 <li><b>page down</b>, <b>page up</b>: move eight items forward or backward</li>
