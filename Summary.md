@@ -17,4 +17,4 @@ The keyboard shortcut for opening the menu is <b>alt+2</b> (<b>option+2</b> on m
 
 <b>Source Code</b>
 
-"Skip to Landmarks and Headings" is open source software and the code can be found on the <a href="https://github.com/skipto/extension">GitHub SkipTo Extension repository</a>.
+"Skip to Landmarks and Headings" is open source software and the code can be found at the <a href="https://github.com/skipto/extension">GitHub SkipTo Extension repository</a>.
