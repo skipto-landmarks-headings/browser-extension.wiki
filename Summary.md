@@ -8,7 +8,7 @@ The keyboard shortcut for opening the menu is <b>alt+2</b> (<b>option+2</b> on m
 
 <b>Installation</b>
 
-"Skip to Landmarks and Headings" can be installed in Chrome or Firefox by visiting their respective extensions repositories:
+"Skip to Landmarks and Headings" can be installed in Chrome or Firefox by visiting their respective extensions websites:
 
 <ul>
 <li><a href="https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf">Chrome Web Store page</a></li>
