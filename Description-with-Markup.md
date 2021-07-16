@@ -1,7 +1,3 @@
-<b>Overview</b>
-
-The "Skip to Landmarks and Headings" extension was developed by members of the Accessible IT Group, Disability Resources and Educational Services, College of Applied Health Sciences, University of Illinois at Urbana-Champaign.
-
 <b>Keyboard Shortcuts</b>
 
 To open the "Skip To" menu using the keyboard, press <b>alt+2</b> (<b>option+2</b> on macOS).
