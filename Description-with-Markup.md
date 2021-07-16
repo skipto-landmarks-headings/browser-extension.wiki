@@ -4,9 +4,9 @@ Press <b>alt+2</b> (or <b>option+2</b> on macOS) to open or close the "Skip To" 
 
 Use the following keys to navigate through the menu items:
 <ul>
-<li><b>arrow down</b>, <b>arrow up</b>: move to the next or previous item</li>
-<li><b>page down</b>, <b>page up</b>: move eight items forward or backward</li>
-<li><b>home</b>, <b>end</b>: move to the first or last item</li>
+<li><b>arrow down</b>, <b>arrow up</b>: next or previous item</li>
+<li><b>page down</b>, <b>page up</b>: eight items forward or backward</li>
+<li><b>home</b>, <b>end</b>: first or last item</li>
 <li><b>m</b>: 'main' landmark</li>
 <li><b>n</b>: next 'navigation' landmark</li>
 <li><b>s</b>: next 'search' landmark</li>
