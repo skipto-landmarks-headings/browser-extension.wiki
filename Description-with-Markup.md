@@ -39,4 +39,6 @@ Screen readers have built-in functions to separately view the landmark regions a
 
 <b>What are ARIA Landmark Regions?</b>
 
-Many designers, developers and people browsing the web are not familiar with ARIA landmark regions, but they are a powerful way to make web pages more accessible by identifying the layout and organization of a page for users of screen readers who cannot see the graphical rendering. Some HTML elements such as 'main', 'nav', 'aside', 'header' and 'footer' define landmark regions automatically. Because of these automatic definitions, it is important for web designers and developers to understand how to create and use landmark regions to ensure they are meaningful and useful to users of screen readers.
+Many designers, developers and people browsing the web are not familiar with ARIA landmark regions, but they are a powerful way to make web pages more accessible by identifying the layout and organization of a page for users of screen readers who cannot see the graphical rendering.
+
+Some HTML elements such as 'main', 'nav', 'aside', 'header' and 'footer' define landmark regions automatically. Because of these automatic definitions, it is important for web designers and developers to understand how to create and use landmark regions to ensure they are meaningful and useful to users of screen readers.
