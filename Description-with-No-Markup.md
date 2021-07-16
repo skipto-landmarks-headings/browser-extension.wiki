@@ -1,20 +1,22 @@
-Overview
-
-The "Skip to Landmarks and Headings" extension was developed by members of the Accessible IT Group, Disability Resources and Educational Services, College of Applied Health Sciences, University of Illinois at Urbana-Champaign.
-
 Keyboard Shortcuts
 
-To open the "Skip To" menu using the keyboard, press alt+2 (option+2 on macOS).
+Press alt+2 (or option+2 on macOS) to open or close the "Skip To" menu.
 
-You can move through the menu items by pressing the following keys:
+Use the following keys to navigate through the menu items:
 
-    arrow down, arrow up: step through the items one at a time
-    page down, page up: move eight items forward or backward
-    home, end: move to first or last item
-    m: 'main' landmark
-    n: next 'navigation' landmark
-    s: next 'search' landmark
-    1, 2, 3, 4, 5, 6: next heading of that level
+arrow down, arrow up: next or previous item
+
+page down, page up: eight items forward or backward
+
+home, end: first or last item
+
+m: 'main' landmark
+
+n: next 'navigation' landmark
+
+s: next 'search' landmark
+
+1, 2, 3, 4, 5, 6: next heading of that level
 
 Skip To Options
 
