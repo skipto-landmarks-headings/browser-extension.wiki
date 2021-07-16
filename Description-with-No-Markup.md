@@ -4,19 +4,13 @@ Press alt+2 (or option+2 on macOS) to open or close the "Skip To" menu.
 
 Use the following keys to navigate through the menu items:
 
-arrow down, arrow up: next or previous item
-
-page down, page up: eight items forward or backward
-
-home, end: first or last item
-
-m: 'main' landmark
-
-n: next 'navigation' landmark
-
-s: next 'search' landmark
-
-1, 2, 3, 4, 5, 6: next heading of that level
+* arrow down, arrow up: next or previous item
+* page down, page up: eight items forward or backward
+* home, end: first or last item
+* m: 'main' landmark
+* n: next 'navigation' landmark
+* s: next 'search' landmark
+* 1, 2, 3, 4, 5, 6: next heading of that level
 
 Skip To Options
 
