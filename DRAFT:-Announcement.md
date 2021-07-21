@@ -1,4 +1,4 @@
-## SUBJET LINE
+## SUBJECT LINE
 New SkipTo Browser Extension provides keyboard navigation to Landmarks and Headings 
 
 ## CONTENT
