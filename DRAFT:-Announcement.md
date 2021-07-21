@@ -3,7 +3,7 @@ New SkipTo Browser Extension provides keyboard navigation to Landmarks and Headi
 
 ## CONTENT
 
-The SkipTo Landmarks and Headings browser extension supports the Bypass Blocks requirement of WCAG by provide keyboard support for navigating to selected landmarks and headings on a any web page.  It also helps everyone with a high level outline of the landmark and heading structure of the page to quickly scan the content of well structured pages, including users of screen readers.  
+The "Skip to Landmarks and Headings" browser extension supports the Bypass Blocks requirement of WCAG by provide keyboard support for navigating to selected landmarks and headings on any web page.  It also provides everyone with a high level outline of the landmark and heading structure of a page to quickly scan the content of well structured pages, including users of screen readers.  
 
 SkipTo Extensions for Chrome and Firefox
 
