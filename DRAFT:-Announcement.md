@@ -13,8 +13,8 @@ Firefox Extension URL:
 
 https://addons.mozilla.org/en-US/firefox/addon/skipto/
 
-Your feedback on the extension is important to us, please provide feedback using the GitHub issues:
-https://github.com/skipto/extension/issues
+Your feedback on the extension is important to us, please send e-mail comments to Jon Gunderson using jongund@illinois.edu.
+Please put in the subject line "SkipTo Extension"
 
 If you like the extension, we encourage you to consider giving it a rating and a review.
 
