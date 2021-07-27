@@ -21,5 +21,8 @@ Subject line: "SkipTo Extension Comment"
 
 If you like the extension, we encourage you to consider giving it a rating and a review.
 
-NOTE: The SkipTo extension is an open source project and is free for anyone to use.
+NOTE: The SkipTo extension is an open source project and is free for anyone to use, link to source code can be found on GitHub:
+
+https://github.com/skipto/extension
+
 
