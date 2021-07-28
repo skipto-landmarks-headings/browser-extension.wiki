@@ -16,7 +16,9 @@ https://addons.mozilla.org/en-US/firefox/addon/skipto/
 Your feedback on the extension is important to us, please send e-mail comments to:
 
 Shortcut keys to open the SkipTo menu:
+
 Windows/Linux: `ALT+2` 
+
 macOS: `Option+2`
 
 
