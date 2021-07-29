@@ -20,9 +20,7 @@ Windows/Linux: `ALT+2`
 macOS: `Option+2`
 
 
-Your feedback on the extension is important to us, please send e-mail comments to:
-
-E-mail: jongund@illinois.edu
+Your feedback on the extension is important to us, please send e-mail comments to Jon Gunderson at: jongund@illinois.edu
 
 
 If you like the extension, we encourage you to consider giving it a rating and a review.
