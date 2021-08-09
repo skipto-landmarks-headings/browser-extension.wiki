@@ -25,7 +25,7 @@ Your feedback on the extension is important to us, please send e-mail comments t
 
 If you like the extension, we encourage you to consider giving it a rating and a review.
 
-NOTE: The SkipTo extension is an open source project and is free for anyone to share or use, link to source code can be found on GitHub:
+NOTE: The SkipTo extension is an open source project and is free for anyone to share or use, the following is a link to source code on GitHub:
 
 https://github.com/skipto/extension
 
