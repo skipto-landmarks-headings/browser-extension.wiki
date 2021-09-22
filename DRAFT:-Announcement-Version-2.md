@@ -1,5 +1,5 @@
 ## SUBJECT LINE
-SkipTo Landmarks and Headings Version 2 is now available 
+Browser Extension SkipTo Landmarks and Headings Version 2 is now available 
 
 ## CONTENT
 
