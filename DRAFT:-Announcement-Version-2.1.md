@@ -17,7 +17,7 @@ Shortcut keys to open the SkipTo menu:
 * Windows/Linux: Alt+2
 * macOS: Option+2
 
-Your feedback on the extension is important to us. Please send email comments to Jon Gunderson at: jongund@illinois.edu.
+Your feedback on the extension is important to us. Please send email comments to [Jon Gunderson](mailto:jongund@illinois.edu).
 
 If you find the extension useful, we encourage you to consider giving it a rating and a review.
 
