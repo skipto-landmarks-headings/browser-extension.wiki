@@ -12,7 +12,7 @@ SkipTo Landmarks & Headings also gives keyboard-only users a powerful alternativ
 
 The SkipTo menu provides a high-level outline of the landmarks and headings on the page, useful to all users for quickly scanning the content on the page, including users of screen readers. For web developers and accessibility testers, it provides a convenient way to view the current landmarks and headings structure on a page.
 
-Based on user feedback, version 2.1 now includes ‘contentinfo’ and ‘complementary’ landmarks by default, and an options setting for choosing whether to include ‘complementary’ landmarks. More information on “SkipTo Landmarks & Headings”, including all keyboard shortcuts, can be found at [https://skipto.github.io](https://skipto.github.io).
+Based on user feedback, version 2.1 now includes ‘contentinfo’ and ‘complementary’ landmarks by default, and an options setting for choosing whether to include ‘complementary’ landmarks. More information, including all SkipTo extension keyboard shortcuts, can be found at [https://skipto.github.io](https://skipto.github.io).
 
 Chrome Extension URL:
 https://chrome.google.com/webstore/detail/skipto-landmarks-headings/fjkpbfcodhflpdildjbmdhhmcoplghgf
