@@ -8,7 +8,7 @@ The SkipTo Landmarks & Headings browser extension implements a long missing user
 
 The SkipTo Landmarks & Headings browser extension implements a long-standing accessibility feature ([2.5.1 Provide Structural Navigation](https://www.w3.org/TR/2015/NOTE-UAAG20-Reference-20151215/#sc_251)) that has been missing from browsers for many years. It does this by providing keyboard navigation to landmarks and headings on any web web page.
 
-SkipTo Landmarks & Headings also gives keyboard only users a powerful alternative to the simple “Skip To Main” link often used to implement the “Bypass Blocks of Content” requirement of WCAG.
+SkipTo Landmarks & Headings also gives keyboard-only users a powerful alternative to the simple “Skip To Main” link often used to implement the [“Bypass Blocks of Content”](https://www.w3.org/TR/WCAG21/#bypass-blocks) requirement of WCAG.
 
 The SkipTo menu provides a high-level outline of the landmarks and headings on the page, useful to all users for quickly scanning the content on the page, including users of screen readers.  It is also useful to web developers and accessibility testers to provide a convenient way  view the current landmarks and headings on a page.
 
