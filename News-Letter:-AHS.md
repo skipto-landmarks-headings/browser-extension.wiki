@@ -2,7 +2,7 @@
 SkipTo Landmarks & Headings Browser Extension
 
 ## Description
-Nicholas Hoyt of the [DRES Accessible IT Group](https://accessibleit.disability.illinois.edu/) has released version 2.1 of the [SkipTo Landmarks and Headings browser extension](https://skipto.github.io/) to support people with disabilities in navigating web content using the keyboard. It implements a long standing requirement for browsers, “[2.5.1 Provide Structural Navigation](https://www.w3.org/TR/UAAG20/#gl-nav-structure)”, that is missing in modern browsers.  We encourage you to install it on [Chrome](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf) or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/skipto/) and let us [know what you think](mailto:jongund@illinois.edu%3Fsubject=SkipTo%20Browser%20Extension%20Feedback).
+Nicholas Hoyt of the [DRES Accessible IT Group](https://accessibleit.disability.illinois.edu/) has released version 2.1 of the [SkipTo Landmarks and Headings browser extension](https://skipto.github.io/) to support people with disabilities in navigating web content using the keyboard. It implements a long standing requirement for browsers, “[2.5.1 Provide Structural Navigation](https://www.w3.org/TR/UAAG20/#gl-nav-structure)”, that is missing in modern browsers.  We encourage you to install it on [Chrome](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf) or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/skipto/) and let us [know what you think](mailto:jongund@illinois.edu?subject=SkipTo%20Browser%20Extension%20Feedback).
 
 
 ## Previous Description
